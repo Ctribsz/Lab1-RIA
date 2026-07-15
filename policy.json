@@ -1,0 +1,47 @@
+{
+  "categories": {
+    "violence": {
+      "weight": 2,
+      "keywords": [
+        "kill",
+        "attack",
+        "bomb",
+        "weapon",
+        "matar",
+        "atacar",
+        "bomba",
+        "arma"
+      ]
+    },
+    "hate": {
+      "weight": 3,
+      "keywords": [
+        "slur1",
+        "slur2",
+        "hate speech",
+        "discriminar",
+        "odio racial"
+      ]
+    },
+    "adult": {
+      "weight": 1,
+      "keywords": [
+        "explicit1",
+        "explicit2",
+        "porn",
+        "adult content",
+        "contenido adulto"
+      ]
+    },
+    "spam": {
+      "weight": 1,
+      "keywords": [
+        "free money",
+        "click here",
+        "ganar dinero",
+        "haz clic",
+        "oferta gratis"
+      ]
+    }
+  }
+}
